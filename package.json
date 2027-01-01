@@ -1,0 +1,20 @@
+{
+  "name": "kmon",
+  "version": "1.0.0",
+  "description": "Terminal-based Apache Kafka client built with Node.js and KafkaJS",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "kmon": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "seed": "node seed/seed-mytest.js",
+    "simulate": "node seed/simulate-cluster.js",
+    "check": "node --check src/index.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}
+

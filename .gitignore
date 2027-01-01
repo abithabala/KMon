@@ -1,0 +1,6 @@
+node_modules/
+seed/
+.kmon/
+*.log
+.DS_Store
+
